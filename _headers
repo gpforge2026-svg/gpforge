@@ -1,0 +1,8 @@
+/versoes.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+/firmware/*
+  Access-Control-Allow-Origin: *
+/editor/*
+  Access-Control-Allow-Origin: *
+  Content-Type: application/octet-stream
